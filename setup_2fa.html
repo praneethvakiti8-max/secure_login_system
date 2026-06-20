@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head><title>Setup 2FA</title></head>
+<body>
+    <h2>Step 2: Set Up Two-Factor Authentication (2FA)</h2>
+    <p>Scan the QR code below with an Authenticator app (like Google Authenticator or Authy):</p>
+    <img src="data:image/png;base64,{{ qr_code }}" alt="2FA QR Code"><br>
+    <p>Or manually enter this secret key: <strong>{{ secret }}</strong></p>
+    
+    <form action="/verify-setup" method="POST">
+        <label>Enter the 6-digit code from your app to verify:</label><br>
+        <input type="text" name="token" required autocomplete="off" placeholder="123456"><br><br>
+        <button type="submit">Verify & Finish Registration</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head><title>Register</title></head>
+<body>
+    <h2>Create Secure Account</h2>
+    <form method="POST">
+        <label>Username (4-20 chars, alphanumeric):</label><br>
+        <input type="text" name="username" required minlength="4" maxlength="20"><br><br>
+        <label>Password (min 8 chars):</label><br>
+        <input type="password" name="password" required minlength="8"><br><br>
+        <button type="submit">Next: Set Up 2FA</button>
+    </form>
+    <p>Already have an account? <a href="/login">Login here</a></p>
+</body>
+</html>
